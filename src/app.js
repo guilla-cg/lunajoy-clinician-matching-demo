@@ -10,8 +10,8 @@ const NEEDS = [['anxiety','Anxiety'],['depression','Depression'],['trauma','Trau
 function SelectField({ label, value, onChange, options, hint }) {
   return h('div', { className:'field' },
     h('label', null, label),
-    h('select', { value, onChange:e=>onChange(e.target.value) }, options.map(([key,name])=>h('option',{value:key,key},name))),
-    hint ? h('span',{className:'field-hint'},hint) : null
+    hint ? h('span',{className:'field-hint'},hint) : null,
+    h('select', { value, onChange:e=>onChange(e.target.value) }, options.map(([key,name])=>h('option',{value:key,key},name)))
   );
 }
 
@@ -76,7 +76,7 @@ function App(){
     h('section',{className:'hero'},h('div',null,h('div',{className:'eyebrow'},'A more personal way to find care'),h('h1',null,'Find a clinician who fits your life.'),h('p',null,'Tell us what matters to you. We’ll help you explore licensed clinicians whose availability, coverage and experience align with your preferences.'))),
     h('main',{className:'main'},
       h('section',{className:'panel form-panel','aria-labelledby':'intake-title'},
-        h('div',{className:'panel-heading'},h('div',null,h('h2',{id:'intake-title'},'Your care preferences'),h('p',null,'Start with what matters most to you.'))),
+        h('div',{className:'panel-heading'},h('div',null,h('h2',{id:'intake-title'},'Your care preferences'))),
         h('form',{onSubmit:submit},
           h('div',{className:'field'},h('span',{className:'legend'},'What kind of care are you looking for?'),h(Toggle,{value:appointmentType,onChange:setAppointmentType,items:[['therapy','Therapy'],['medication','Medication']]})),
           h(SelectField,{label:'Where do you live?',value:state,onChange:setState,options:STATES.map(([key,name])=>[key,name])}),
