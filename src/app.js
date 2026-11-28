@@ -72,11 +72,11 @@ function App(){
   }
 
   return h('div',{className:'shell'},
-    h('header',{className:'topbar'},h('div',{className:'brand'},h('span',{className:'brandmark','aria-hidden':true},'l'),h('span',null,'LunaJoy')),h('div',{className:'top-meta'},h('span',{className:'demo-pill'},'Product demo'),h('span',{className:'secure'},'✳  Your care, thoughtfully matched'))),
-    h('section',{className:'hero'},h('div',null,h('div',{className:'eyebrow'},'A more personal way to find care'),h('h1',null,'Find a clinician who fits your life.'),h('p',null,'Tell us what matters to you. We’ll help you explore licensed clinicians whose availability, coverage and experience align with your preferences.')),h('div',{className:'hero-note'},h('span',{className:'sparkle'},'✳'),h('span',null,'A few details · Better-fit options'))),
+    h('header',{className:'topbar'},h('div',{className:'brand'},h('span',{className:'brandmark','aria-hidden':true},'l'),h('span',null,'LunaJoy'))),
+    h('section',{className:'hero'},h('div',null,h('div',{className:'eyebrow'},'A more personal way to find care'),h('h1',null,'Find a clinician who fits your life.'),h('p',null,'Tell us what matters to you. We’ll help you explore licensed clinicians whose availability, coverage and experience align with your preferences.'))),
     h('main',{className:'main'},
       h('section',{className:'panel form-panel','aria-labelledby':'intake-title'},
-        h('div',{className:'panel-heading'},h('div',null,h('h2',{id:'intake-title'},'Your care preferences'),h('p',null,'Start with what matters most to you.')),h('span',{className:'step'},'01 / 01')),
+        h('div',{className:'panel-heading'},h('div',null,h('h2',{id:'intake-title'},'Your care preferences'),h('p',null,'Start with what matters most to you.'))),
         h('form',{onSubmit:submit},
           h('div',{className:'field'},h('span',{className:'legend'},'What kind of care are you looking for?'),h(Toggle,{value:appointmentType,onChange:setAppointmentType,items:[['therapy','Therapy'],['medication','Medication']]})),
           h(SelectField,{label:'Where do you live?',value:state,onChange:setState,options:STATES.map(([key,name])=>[key,name])}),
