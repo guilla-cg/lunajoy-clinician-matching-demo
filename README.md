@@ -20,14 +20,19 @@ A Vercel-ready full-stack demo for matching patients with fictional mental-healt
 
 ## Run locally
 
-Install dependencies, then run the Vite dev server:
+Install dependencies:
 
 ```bash
 npm install
-npm run dev
 ```
 
-The app will be served locally by Vercel Dev with `/match` and `/clinicians` routes.
+To run the full demo, including the `/match`, `/clinicians`, and `/match/explain` API routes, start the Vercel development server from the repository root:
+
+```bash
+npx vercel dev
+```
+
+To preview only the frontend without the API routes, run `npm run dev` instead.
 
 ## Documentation
 
